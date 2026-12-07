@@ -1,0 +1,2 @@
+job_descriptions,correct_tags_TP,wrong_tags_FP,missing_tags_FN,precision,recall,F1_score
+50,172,28,64,0.86,0.7288,0.789
